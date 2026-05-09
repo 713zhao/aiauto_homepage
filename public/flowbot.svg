@@ -1,0 +1,27 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient1" x1="128" y1="0" x2="128" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="50%" stop-color="#0066FF" />
+      <stop offset="100%" stop-color="#8A2BE2" />
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0" y1="128" x2="256" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#8A2BE2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Speech bubble with F integrated -->
+  <path d="M128 20C68.35 20 20 68.35 20 128C20 152.88 28.37 175.76 42.44 194.22L36 220C34.77 225.26 39.74 230.23 45 229L70.78 222.56C87.24 231.63 106.88 236 128 236C187.65 236 236 187.65 236 128C236 68.35 187.65 20 128 20ZM128 206C112.55 206 97.94 202.6 84.8 196.48C90.23 189.64 96.15 182.17 99 175C104.38 161.47 101.93 151.78 102 152C110 152 143 152 150 152C161 152 170 143 170 132C170 121 161 112 150 112L106 112C94.95 112 86 120.95 86 132C86 138 88.5 143.5 92.5 147.5C88.2 155.8 79.5 168.2 71.5 178C62.92 163.66 58 146.42 58 128C58 89.34 89.34 58 128 58C166.66 58 198 89.34 198 128C198 166.66 166.66 198 128 198V206Z" fill="url(#gradient1)"/>
+
+  <!-- Robot Head inside -->
+  <rect x="80" y="86" width="96" height="52" rx="26" fill="white" />
+  
+  <!-- Antenna -->
+  <line x1="128" y1="64" x2="128" y2="86" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="60" r="8" fill="white" />
+  
+  <!-- Eyes -->
+  <circle cx="106" cy="112" r="8" fill="#00E5FF" />
+  <circle cx="150" cy="112" r="8" fill="#00E5FF" />
+</svg>
