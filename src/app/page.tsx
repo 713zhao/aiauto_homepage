@@ -4,6 +4,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Bot, CalendarCheck, Zap, MessageCircle, Clock, LineChart, Globe, Star, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { ChatWidget } from "@/components/chat-widget";
+import { FadeIn } from "@/components/fade-in";
 
 export default function Home() {
   return (
@@ -37,7 +38,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-900/40 via-black to-black -z-10"></div>
-        <div className="container mx-auto px-6 text-center">
+        <FadeIn direction="up" className="container mx-auto px-6 text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm text-gray-300 mb-8">
             <span className="flex h-2 w-2 rounded-full bg-blue-500 animate-pulse"></span>
             Enterprise AI Solutions
@@ -61,12 +62,12 @@ export default function Home() {
               </Button>
             </Link>
           </div>
-        </div>
+        </FadeIn>
       </section>
 
       {/* Services Section */}
       <section id="services" className="py-24 border-t border-white/5">
-        <div className="container mx-auto px-6">
+        <FadeIn direction="up" className="container mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Intelligent Services</h2>
             <p className="text-gray-400">Powerful automation tools tailored for your business needs.</p>
@@ -126,12 +127,12 @@ export default function Home() {
               </CardContent>
             </Card>
           </div>
-        </div>
+        </FadeIn>
       </section>
 
       {/* Why Choose Us */}
       <section className="py-24 border-t border-white/5 bg-white/[0.02]">
-        <div className="container mx-auto px-6">
+        <FadeIn direction="up" className="container mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Why Choose FlowBot</h2>
             <p className="text-gray-400">Built for scale, designed for performance.</p>
@@ -158,12 +159,12 @@ export default function Home() {
               <p className="text-sm text-gray-400">Automate repetitive manual tasks</p>
             </div>
           </div>
-        </div>
+        </FadeIn>
       </section>
 
       {/* Pricing Section */}
       <section id="pricing" className="py-24 border-t border-white/5">
-        <div className="container mx-auto px-6">
+        <FadeIn direction="up" className="container mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Simple, Transparent Pricing</h2>
             <p className="text-gray-400">Scale your automation as your business grows.</p>
@@ -228,12 +229,12 @@ export default function Home() {
               </CardFooter>
             </Card>
           </div>
-        </div>
+        </FadeIn>
       </section>
 
       {/* FAQ Section */}
       <section id="faq" className="py-24 border-t border-white/5">
-        <div className="container mx-auto px-6 max-w-3xl">
+        <FadeIn direction="up" className="container mx-auto px-6 max-w-3xl">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Frequently Asked Questions</h2>
           </div>
@@ -263,7 +264,7 @@ export default function Home() {
               </AccordionContent>
             </AccordionItem>
           </Accordion>
-        </div>
+        </FadeIn>
       </section>
 
       {/* Footer */}

@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Phone, Mail, MessageCircle, Send, Video, ArrowLeft } from "lucide-react";
 import Link from "next/link";
+import { FadeIn } from "@/components/fade-in";
 
 export default function ContactPage() {
   return (
@@ -29,19 +30,19 @@ export default function ContactPage() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-900/40 via-black to-black -z-10"></div>
-        <div className="container mx-auto px-6 text-center">
+        <FadeIn direction="up" className="container mx-auto px-6 text-center">
           <h1 className="text-4xl md:text-6xl font-bold tracking-tighter mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-gray-500">
             Get in Touch
           </h1>
           <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed">
             Ready to automate your business? Reach out to us on any of the platforms below.
           </p>
-        </div>
+        </FadeIn>
       </section>
 
       {/* Contact Grid */}
       <section className="pb-32 relative z-10">
-        <div className="container mx-auto px-6 max-w-5xl">
+        <FadeIn direction="up" delay={0.2} className="container mx-auto px-6 max-w-5xl">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             
             {/* Email */}
@@ -143,7 +144,7 @@ export default function ContactPage() {
             </Card>
 
           </div>
-        </div>
+        </FadeIn>
       </section>
 
       {/* Footer */}

@@ -11,20 +11,32 @@ export function ChatWidget() {
   ]);
   const [inputValue, setInputValue] = useState("");
 
-  const handleSend = () => {
+  const handleSend = async () => {
     if (!inputValue.trim()) return;
     
+    const userMsg = inputValue;
     // Add user message
-    setMessages((prev) => [...prev, { text: inputValue, isUser: true }]);
+    setMessages((prev) => [...prev, { text: userMsg, isUser: true }]);
     setInputValue("");
 
-    // Simulate reply
-    setTimeout(() => {
+    try {
+      const response = await fetch("http://localhost:3001/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: userMsg }),
+      });
+      const data = await response.json();
+
       setMessages((prev) => [
         ...prev,
-        { text: "Thanks for reaching out! A member of our team will get back to you shortly. You can also reach us on Telegram.", isUser: false }
+        { text: data.reply || "Message received.", isUser: false }
       ]);
-    }, 1000);
+    } catch (error) {
+      setMessages((prev) => [
+        ...prev,
+        { text: "Server is currently disconnected. Please reach out via WhatsApp.", isUser: false }
+      ]);
+    }
   };
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
