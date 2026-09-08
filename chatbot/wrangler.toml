@@ -1,0 +1,13 @@
+name = "flowbot-backend"
+main = "src/index.ts"
+compatibility_date = "2024-05-09"
+
+kv_namespaces = [
+  { binding = "KNOWLEDGE_KV", id = "290004470964439a9f420235bc5a9bee" }
+]
+
+[triggers]
+crons = ["0 8 * * *"] # Run daily at 8:00 AM
+
+[vars]
+# You will need to add GEMINI_API_KEY via `npx wrangler secret put GEMINI_API_KEY`
